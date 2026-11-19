@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 700" width="1220" height="700" font-family="system-ui, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Mapa de navegación de PádelComunidad</title>
+  <desc id="d">Las 7 páginas del portal: flujo Turnos, Confirmar reserva, Justificante y Mis turnos; páginas de lectura Normas, Aviso legal y Privacidad; y el recuadro de cabecera y pie común a todas las páginas.</desc>
+  <defs>
+    <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1220" height="700" fill="#ffffff"/>
+
+  <!-- ============ FLUJO DE LA TAREA (fila superior) ============ -->
+  <g stroke="#1d4ed8" stroke-width="2" fill="#dbeafe">
+    <rect x="70" y="130" width="180" height="70" rx="10"/>
+    <rect x="370" y="130" width="180" height="70" rx="10"/>
+    <rect x="670" y="130" width="180" height="70" rx="10"/>
+    <rect x="970" y="130" width="180" height="70" rx="10"/>
+  </g>
+  <g fill="#0f172a" text-anchor="middle" font-size="15">
+    <text x="160" y="161" font-weight="700">Turnos</text>
+    <text x="160" y="182" font-size="13">index.html</text>
+    <text x="460" y="161" font-weight="700">Confirmar reserva</text>
+    <text x="460" y="182" font-size="13">reserva.html</text>
+    <text x="760" y="161" font-weight="700">Justificante</text>
+    <text x="760" y="182" font-size="13">justificante.html</text>
+    <text x="1060" y="161" font-weight="700">Mis turnos</text>
+    <text x="1060" y="182" font-size="13">mis-turnos.html</text>
+  </g>
+
+  <!-- flechas del flujo -->
+  <g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#flecha)">
+    <path d="M250 165 H368"/>
+    <path d="M550 165 H668"/>
+    <path d="M850 165 H968"/>
+    <!-- vueltas atrás, por encima de la fila -->
+    <path d="M460 130 C460 70, 160 70, 160 128"/>
+    <path d="M760 130 C760 -10, 130 -10, 130 128"/>
+  </g>
+  <g fill="#334155" font-size="12" text-anchor="middle">
+    <text x="310" y="145">botón</text>
+    <text x="310" y="158">Continuar</text>
+    <text x="610" y="145">botón</text>
+    <text x="610" y="158">Confirmar reserva</text>
+    <text x="910" y="145">enlace</text>
+    <text x="910" y="158">Ver mis turnos</text>
+    <text x="310" y="84">botón Cambiar turno</text>
+    <text x="445" y="40">enlace Hacer otra reserva</text>
+  </g>
+
+  <!-- ============ PÁGINAS DE LECTURA (fila central) ============ -->
+  <g stroke="#15803d" stroke-width="2" fill="#dcfce7">
+    <rect x="240" y="380" width="180" height="70" rx="10"/>
+    <rect x="480" y="380" width="180" height="70" rx="10"/>
+    <rect x="720" y="380" width="180" height="70" rx="10"/>
+  </g>
+  <g fill="#0f172a" text-anchor="middle" font-size="15">
+    <text x="330" y="411" font-weight="700">Normas de uso</text>
+    <text x="330" y="432" font-size="13">normas.html</text>
+    <text x="570" y="411" font-weight="700">Aviso legal</text>
+    <text x="570" y="432" font-size="13">aviso-legal.html</text>
+    <text x="810" y="411" font-weight="700">Privacidad</text>
+    <text x="810" y="432" font-size="13">privacidad.html</text>
+  </g>
+
+  <!-- Confirmar reserva → Normas (casilla de aceptación) -->
+  <path d="M400 200 V378" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#flecha)"/>
+  <text x="410" y="295" font-size="12" fill="#334155">enlace normas (casilla)</text>
+
+  <!-- ============ CABECERA Y PIE COMUNES (fila inferior) ============ -->
+  <rect x="30" y="560" width="1160" height="70" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2" stroke-dasharray="8 5"/>
+  <g fill="#0f172a" text-anchor="middle">
+    <text x="610" y="589" font-size="16" font-weight="700">Cabecera y pie (todas las páginas)</text>
+    <text x="610" y="610" font-size="13">Menú: Turnos · Mis turnos · Normas — Pie: Aviso legal · Privacidad · Normas de uso</text>
+  </g>
+
+  <g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#flecha)">
+    <!-- menú → Turnos (borde izquierdo) -->
+    <path d="M45 560 V165 H68"/>
+    <!-- menú → Mis turnos (borde derecho) -->
+    <path d="M1175 560 V165 H1152"/>
+    <!-- menú y pie → Normas -->
+    <path d="M280 560 V452"/>
+    <path d="M380 560 V452"/>
+    <!-- pie → Aviso legal y Privacidad -->
+    <path d="M570 560 V452"/>
+    <path d="M810 560 V452"/>
+  </g>
+  <g fill="#334155" font-size="12">
+    <text x="53" y="360">menú</text>
+    <text x="1167" y="360" text-anchor="end">menú</text>
+    <text x="272" y="510" text-anchor="end">menú</text>
+    <text x="388" y="510">pie</text>
+    <text x="578" y="510">pie</text>
+    <text x="818" y="510">pie</text>
+  </g>
+
+  <!-- ============ LEYENDA ============ -->
+  <g font-size="12" fill="#0f172a">
+    <rect x="30" y="662" width="16" height="16" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="54" y="675">Página de tarea</text>
+    <rect x="180" y="662" width="16" height="16" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+    <text x="204" y="675">Página de lectura</text>
+    <rect x="350" y="662" width="16" height="16" rx="3" fill="#f1f5f9" stroke="#475569" stroke-width="2" stroke-dasharray="3 2"/>
+    <text x="374" y="675">Elemento común a todas las páginas</text>
+  </g>
+</svg>
