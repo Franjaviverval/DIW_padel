@@ -6,7 +6,7 @@
     flex-direction: column;
     gap: var(--espacio-m);
     padding: var(--espacio-s);
-    margin: 0;
+    margin: var(--espacio-m) 0;
     border: 1px solid var(--color-acento);
     border-radius: var(--radio-tarjeta);
     background-color: var(--color-acento-tenue);

@@ -60,6 +60,13 @@
     text-wrap: pretty;
   }
 
+  dl {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    column-gap: var(--espacio-s);
+    width: fit-content;
+  }
+
   small {
     font-size: var(--paso-0);
   }
@@ -75,11 +82,39 @@
   table,
   th,
   td {
-    text-align: right;
     border: 1px solid var(--color-borde);
+    padding: var(--espacio-s);
+    text-align: center;
+    border-spacing: var(--espacio-s);
+    border-collapse: collapse;
+    margin: var(--espacio-m) 0;
+  }
+
+  tbody {
+    padding: var(--espacio-s);
   }
 
   fieldset {
     border: 1px solid var(--color-acento);
+    margin: var(--espacio-m) 0;
+    padding: var(--espacio-s);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--espacio-s);
+  }
+
+  form {
+    margin: var(--espacio-m) 0;
+  }
+
+  section {
+    margin: var(--espacio-m) 0;
+  }
+
+  nav {
+    display: flex;
+    gap: var(--espacio-s);
   }
 }
