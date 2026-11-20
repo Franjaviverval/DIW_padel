@@ -56,3 +56,14 @@ docs/                  Ficha de caso, decisiones de diseño, registro de licenci
 ## Commits
 
 Un commit al final de cada sesión: `S01: tokens de color del caso 07`.
+
+## Mediciones de main
+
+| Página | Viewport | Porcentaje | Captura |
+| :---: | :---: | :---: | :---: |
+| [index.html](index.html) | 390 x 844 | 83.6% | ![index-390.png](docs/medidas/index-390.png) |
+| [index.html](index.html) | 768 x 1024 | 64.5% | ![index-768.png](docs/medidas/index-768.png) |
+| [index.html](index.html) | 1440 x 900 | 54.5% | ![index-1440.png](docs/medidas/index-1440.png) |
+| [reserva.html](reserva.html) | 390 x 844 | 83.6% | ![reserva-390.png](docs/medidas/reserva-390.png) |
+| [reserva.html](reserva.html) | 768 x 1024 | 75% | ![reserva-768.png](docs/medidas/reserva-768.png) |
+| [reserva.html](reserva.html) | 1440 x 900 | 59% | ![reserva-1440.png](docs/medidas/reserva-1440.png) |
