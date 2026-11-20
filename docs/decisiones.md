@@ -68,3 +68,20 @@ Se utilizan los tokens semánticos para no tener que usar los primitvos directam
 4. Para los componentes he utilizado los estado que pedia el enunciado como :checked, :has :focus-visible :disabled
 para establecer los estilos de cada uno de los estados. Se ha mantenido la especificidad de (0,2,0) que se exige en la
 práctica.
+
+## 6. Decisiones por dispositivo
+
+1. El menú va abajo en el móvil porque es una zona más cercana a los pulgares y por tanto facilita el uso de del menú de navegación.
+   El hecho de que el foco salte de la cabecera a la barra de navegación inferior puede parecer raro y permitir que se pierda el foco,
+   sin embargo, rápidamente te das cuenta que estás navegando en primer lugar y visitando el contenido después. Por lo tanto es una solución muy buena.
+   En primer lugar nos momvemos por los menús de navegación, ya sea para volver al inicio o saltar a una página, y si estamos bien en la que estamos, entonces
+   navegamos por el contenido.
+
+2. Va encima en el móvil y a la derecha en el escritorio, para aprobechar mejor el espacio. En escritorio tenemos un espacio horizontal mayor y es bueno aprobecharlo.
+   De esa forma tenemos el contenido visible sin necesidad de hacer scroll. Sin embargo en el móvil no hay tanto espacio horizontal y al no caber el contenido es preferible que
+   esté en vertical y pasar de un elemento a otro mediante un scroll vertical. Los usuarios están acostumbrados a scrollear verticalmente, si hubiera elementos para ver en horizontal
+   podría suponer una molestia o que no llegaran a verlo.
+
+3. Cuando no caben los elementos se desplazan hacia abajo
+
+4. La barra inferior es más accesible y rápida de manejar. El menú desplegable lo usaría en caso de que hubiera más opciones que mostrar y no cupieran en la barra inferior.
