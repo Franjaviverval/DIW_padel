@@ -30,6 +30,7 @@
     text-decoration: none;
     cursor: pointer;
     transition: background-color 150ms ease;
+    margin: var(--espacio-2xs);
 
     &:hover {
       background-color: var(--color-acento-hover);
