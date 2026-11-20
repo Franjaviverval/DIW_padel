@@ -1,0 +1,36 @@
+@use "../abstracts" as *;
+
+@layer layout {
+  .reserva {
+    display: grid;
+    gap: var(--espacio-m);
+    align-content: start;
+
+    @include desde("lg") {
+      grid-template-columns: 2fr minmax(16rem, 1fr);
+    }
+  }
+
+  .reserva__titulo {
+    @include desde("lg") {
+      grid-column: 1 / -1; // desde la primera a la ultima
+    }
+  }
+
+  .reserva__resumen {
+    @include desde("lg") {
+      position: sticky;   // lo pegamos para que se siga viendo al hacer scroll
+      inset-block-start: var(--espacio-m);
+      grid-column: 2;
+      grid-row: 2;          // esta en la fila 2
+      align-self: start;
+    }
+  }
+
+  .reserva__formulario {
+    @include desde("lg") {
+      grid-column: 1;
+      grid-row: 2; // misma fila que resumen porque asi lo dice el ejercicio
+    }
+  }
+}
