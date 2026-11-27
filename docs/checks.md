@@ -24,12 +24,15 @@ y no utilizar colores literales para facilitar el cambio de paleta o usar siempr
 Podría utilizar algún framework cómo Bootstrap para crear estilos rápidamente.
 Podría diseñar primeramente con Figma y exportar los datos a mi proyecto
 
+Las ventajas de usar este tipo tecnología es que te aseguras que se cumplen los criterios especificado. La desventaja es que puede que lleve más tiempo el desarrollo.
 # A3 Preprocesadores
 
 ## 1
+pasa por lo ficheros: abstract/tokens.scs de donde se compila a estilos.css de donde lo recoge finalmente el navegador.
+Es utilizado en: estilos.css, _elementos.scss, _avisos-scss, _boton.scss, _guia.scss, _invitados.scss y boton--peligro_scss
 
 ## 2
-@use y @forward es la manera moderna de hacerlo
+@use y @forward es la manera moderna de hacerlo. Tiene mejor control de errores
 
 ## 3
 El navegador no interpreta directamente Sass. Es necesario compilarlo. Las propiedades que modificamos o añadimos en Sass
