@@ -1,0 +1,21 @@
+@use "../abstracts" as *;
+
+@layer components {
+  .boton--peligro {
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      background-color: var(--color-acento);
+    }
+
+    &:focus-visible {
+      background-color: var(--color-peligro);
+      color: var(--color-sobre-peligro);
+    }
+  }
+
+  .boton--peligro:hover {
+    background-color: var(--color-peligro);
+    color: var(--color-sobre-peligro);
+  }
+}

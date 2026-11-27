@@ -65,6 +65,8 @@ $tema: (
   "foco": ("acento-700", "acento-400"),
   // TODO Fase 1: añade los que necesites (error, aviso, desactivado…)
   "error": ("error-700", "error-300"),
+  "peligro": ("error-700", "error-300"),
+  "sobre-peligro": ("neutro-0", "neutro-900")
 );
 
 // -------------------------------------------------------------
@@ -85,6 +87,7 @@ $pares-contraste: (
   ("exito", "exito-tenue", 4.5),
   ("borde-control", "superficie", 3),
   ("foco", "fondo", 3),
+  ("sobre-peligro", "peligro", 4.5)
 );
 
 // -------------------------------------------------------------
