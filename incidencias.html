@@ -27,8 +27,8 @@
   <main id="contenido" class="contenedor">
     <h1>Incidencia</h1>
 
-    <form action="incidencias.html" method="post" class="form">
-      <fieldset class="form__fieldset">
+    <form action="incidencias.html" method="post" class="form--incidencia">
+      <fieldset class="form__fieldset form__fieldset--fila">
         <legend class="form__legend">Tipo incidencia</legend>
         <label for="radio-estado" class="form__label"> Estado
           <input type="radio" name="tipo" value="estado" class="form__radio" id="radio-estado">
@@ -57,8 +57,9 @@
         <label for="input-correo" class="form__label">Email</label>
         <input type="email" name="email" id="input-correo" class="form__input">
 
-        <label for="input-privacidad" class="form__label">Privacidad</label>
-        <input type="checkbox" name="privado" id="input-privacidad" class="form__input" required>
+        <label for="input-privacidad" class="form__label">Privacidad
+          <input type="checkbox" name="privado" id="input-privacidad" class="form__check" required>
+        </label>
 
         <button type="submit" class="form__button" id="btn-enviar">Enviar</button>
         <button type="reset" class="boton--peligro">Borrar formulario</button>
