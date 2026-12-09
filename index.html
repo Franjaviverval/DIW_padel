@@ -41,28 +41,30 @@
         <label><input type="radio" name="pista" value="sur"> Sur</label>
       </fieldset>
 
-      <fieldset class="form__fieldset">
+      <fieldset class="form__fieldset turnos">
         <legend>Seleccione su turno</legend>
-        <label class="turno">
-          <input class="turno__control" type="radio" name="turno" value="0900" required>
-          <span class="turno__hora">09:00 – 10:00</span>
-          <span class="turno__estado">Disponible</span>
-        </label>
-        <label class="turno">
-          <input class="turno__control" type="radio" name="turno" value="1000" disabled>
-          <span class="turno__hora">10:00 – 11:00</span>
-          <span class="turno__estado">Ocupado</span>
-        </label>
-        <label class="turno">
-          <input class="turno__control" type="radio" name="turno" value="1800" required>
-          <span class="turno__hora">18:00 – 19:00</span>
-          <span class="turno__estado">Disponible</span>
-        </label>
-        <label class="turno">
-          <input class="turno__control" type="radio" name="turno" value="1900" required>
-          <span class="turno__hora">19:00 – 20:00</span>
-          <span class="turno__estado">Disponible</span>
-        </label>
+        <div class="turnos__lista">
+          <label class="turno">
+            <input class="turno__control" type="radio" name="turno" value="0900" required>
+            <span class="turno__hora">09:00 – 10:00</span>
+            <span class="turno__estado">Disponible</span>
+          </label>
+          <label class="turno">
+            <input class="turno__control" type="radio" name="turno" value="1000" disabled>
+            <span class="turno__hora">10:00 – 11:00</span>
+            <span class="turno__estado">Ocupado</span>
+          </label>
+          <label class="turno">
+            <input class="turno__control" type="radio" name="turno" value="1800" required>
+            <span class="turno__hora">18:00 – 19:00</span>
+            <span class="turno__estado">Disponible</span>
+          </label>
+          <label class="turno">
+            <input class="turno__control" type="radio" name="turno" value="1900" required>
+            <span class="turno__hora">19:00 – 20:00</span>
+            <span class="turno__estado">Disponible</span>
+          </label>
+        </div>
       </fieldset>
 
       <button class="boton" type="submit">Continuar</button>

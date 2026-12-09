@@ -1,0 +1,39 @@
+@use "../abstracts" as *;
+
+@layer layout {
+  .lectura {
+    @include desde("lg") {
+      display: grid;
+      grid-template-columns: 14rem minmax(0, 1fr);
+      column-gap: var(--espacio-l);
+      align-content: start;
+    }
+
+    @include desde("xl") {
+      grid-template-columns: 18rem minmax(0, 1fr);
+    }
+  }
+
+  .lectura__titulo {
+    @include desde("lg") {
+      grid-column: 1 / -1; // ocupa las dos columnas
+    }
+  }
+
+  .lectura__indice {
+    @include desde("lg") {
+      position: sticky; // se queda a la vista mientras se lee
+      inset-block-start: var(--espacio-m);
+      grid-column: 1;
+      grid-row: 2;
+      align-self: start; // sin esto el sticky no funciona: se estiraría a todo el alto
+    }
+  }
+
+  .lectura__cuerpo {
+    @include desde("lg") {
+      grid-column: 2;
+      grid-row: 2; // misma fila que el índice
+    }
+  }
+}

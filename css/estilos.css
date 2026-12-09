@@ -352,6 +352,52 @@
     }
   }
 }
+@layer layout {
+  @media (min-width: 64em) {
+    .lectura {
+      display: grid;
+      grid-template-columns: 14rem minmax(0, 1fr);
+      column-gap: var(--espacio-l);
+      align-content: start;
+    }
+  }
+  @media (min-width: 90em) {
+    .lectura {
+      grid-template-columns: 18rem minmax(0, 1fr);
+    }
+  }
+  @media (min-width: 64em) {
+    .lectura__titulo {
+      grid-column: 1/-1;
+    }
+  }
+  @media (min-width: 64em) {
+    .lectura__indice {
+      position: sticky;
+      inset-block-start: var(--espacio-m);
+      grid-column: 1;
+      grid-row: 2;
+      align-self: start;
+    }
+  }
+  @media (min-width: 64em) {
+    .lectura__cuerpo {
+      grid-column: 2;
+      grid-row: 2;
+    }
+  }
+}
+@layer layout {
+  .turnos {
+    display: block;
+    min-inline-size: 0;
+  }
+  .turnos__lista {
+    display: grid;
+    gap: var(--espacio-s);
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  }
+}
 @layer components {
   .boton {
     min-block-size: 2.75rem;
