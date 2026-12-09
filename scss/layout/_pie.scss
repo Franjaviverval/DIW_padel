@@ -15,6 +15,7 @@
 
   .pie__datos {
     font-style: normal; /* Eliminar la cursiva por defecto */
+    overflow-wrap: anywhere;
   }
 
   .pie__enlaces {
