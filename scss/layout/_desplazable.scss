@@ -1,0 +1,8 @@
+@use "../abstracts" as *;
+
+@layer layout {
+  .desplazable {
+    max-inline-size: 100%;
+    overflow-x: auto;
+  }
+}

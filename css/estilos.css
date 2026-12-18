@@ -324,6 +324,7 @@
   .pagina {
     --altura-menu: calc(2.75rem + 2 * var(--espacio-2xs));
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto 1fr auto;
     min-block-size: 100dvh;
     padding-block-end: var(--altura-menu); /* establece el tam del menu */
@@ -405,6 +406,12 @@
     display: grid;
     gap: var(--espacio-s);
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  }
+}
+@layer layout {
+  .desplazable {
+    max-inline-size: 100%;
+    overflow-x: auto;
   }
 }
 @layer components {
@@ -733,6 +740,21 @@
   }
   .tema__opcion :focus-visible {
     outline: none;
+  }
+}
+@layer components {
+  .ocupacion {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espacio-3xs);
+    min-inline-size: 12ch;
+    font-size: var(--paso-menos-1);
+  }
+  .ocupacion::before {
+    content: "";
+    block-size: var(--espacio-2xs);
+    border: 1px solid var(--color-borde-control);
+    background: linear-gradient(to right, var(--color-acento) var(--ocupacion, 0%), var(--color-superficie) var(--ocupacion, 0%));
   }
 }
 @page {

@@ -31,6 +31,7 @@
   <main id="contenido" class="contenedor">
     <h1>Mis turnos</h1>
 
+    <div class="desplazable" role="region" aria-label="Tabla de mis reservas" tabindex="0">
     <table>
       <caption>Próximas reservas</caption>
       <thead>
@@ -38,6 +39,7 @@
           <th scope="col">Fecha</th>
           <th scope="col">Hora</th>
           <th scope="col">Pista</th>
+          <th scope="col">Ocupación</th>
           <th scope="col">Acción</th>
         </tr>
       </thead>
@@ -46,22 +48,29 @@
           <td><time datetime="2026-11-19">jue 19 nov</time></td>
           <td>18:00 – 19:00</td>
           <td>Central</td>
-          <td><button class="boton boton--secundario" type="button" aria-label="Cancelar la reserva del 19 de noviembre a las 18:00">Cancelar</button></td>
+          <td><span class="ocupacion" style="--ocupacion: 75%">3 de 4 plazas</span></td>
+          <td>
+            <button class="boton boton--secundario" type="button" aria-label="Cancelar la reserva del 19 de noviembre a las 18:00" disabled>Cancelar</button>
+            <small>Menos de 24 h</small>
+          </td>
         </tr>
         <tr>
           <td><time datetime="2026-11-21">sáb 21 nov</time></td>
           <td>10:00 – 11:00</td>
           <td>Norte</td>
+          <td><span class="ocupacion" style="--ocupacion: 50%">2 de 4 plazas</span></td>
           <td><button class="boton boton--secundario" type="button" aria-label="Cancelar la reserva del 21 de noviembre a las 10:00">Cancelar</button></td>
         </tr>
         <tr>
           <td><time datetime="2026-11-25">mié 25 nov</time></td>
           <td>20:00 – 21:00</td>
           <td>Sur</td>
+          <td><span class="ocupacion" style="--ocupacion: 100%">4 de 4 plazas</span></td>
           <td><button class="boton boton--secundario" type="button" aria-label="Cancelar la reserva del 25 de noviembre a las 20:00">Cancelar</button></td>
         </tr>
       </tbody>
     </table>
+    </div>
 
     <nav><a class="boton" href="index.html">Reservar otro turno</a></nav>
   </main>
