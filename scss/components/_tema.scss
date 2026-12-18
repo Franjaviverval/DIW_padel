@@ -1,0 +1,49 @@
+@use "../abstracts" as *;
+
+@layer components {
+  .tema {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: var(--espacio-2xs);
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .tema__titulo {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+  }
+
+  .tema__opcion {
+    @include objetivo-tactil;
+
+    display: inline-flex;
+    gap: var(--espacio-2xs);
+    align-items: center;
+    padding-inline: var(--espacio-xs);
+    border: 1px solid var(--color-borde-control);
+    border-radius: var(--radio-control);
+    font-size: var(--paso-menos-1);
+    cursor: pointer;
+  }
+
+  .tema__opcion:has(:checked) {
+    background-color: var(--color-acento);
+    color: var(--color-sobre-acento);
+  }
+
+  .tema__opcion:has(:focus-visible) {
+    @include foco-visible;
+  }
+
+  .tema__opcion :focus-visible {
+    outline: none;
+  }
+}

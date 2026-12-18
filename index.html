@@ -21,6 +21,12 @@
           <li><a class="menu__enlace" href="normas.html">Normas</a></li>
         </ul>
       </nav>
+      <fieldset class="tema">
+        <legend class="tema__titulo">Tema</legend>
+        <label class="tema__opcion"><input type="radio" name="tema" value="sistema" checked> Sistema</label>
+        <label class="tema__opcion"><input type="radio" name="tema" value="claro"> Claro</label>
+        <label class="tema__opcion"><input type="radio" name="tema" value="oscuro"> Oscuro</label>
+      </fieldset>
     </div>
   </header>
 
@@ -31,7 +37,7 @@
       <fieldset class="form__date">
         <div class="campo">
           <label for="fecha">Fecha
-            <input id="fecha" name="fecha" type="date" required>
+            <input id="fecha" name="fecha" type="date" value="2026-11-19" required>
           </label>
           <p class="campo__error">▲ Elige una fecha para ver los turnos.</p>
         </div>
