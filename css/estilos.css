@@ -579,7 +579,7 @@
 }
 
 @layer components {
-  .avisos {
+  .aviso {
     display: flex;
     flex-direction: column;
     gap: var(--espacio-m);
@@ -589,6 +589,23 @@
     border-radius: var(--radio-tarjeta);
     background-color: var(--color-acento-tenue);
     font-family: var(--fuente-mono);
+  }
+}
+@layer components {
+  .reserva__formulario:has(:where([name=invitados][value="0"]:checked)) .aviso {
+    display: none;
+  }
+  .reserva__formulario .aviso__total {
+    display: none;
+  }
+  .reserva__formulario:has(:where([name=invitados][value="1"]:checked)) .aviso__total--1 {
+    display: inline;
+  }
+  .reserva__formulario:has(:where([name=invitados][value="2"]:checked)) .aviso__total--2 {
+    display: inline;
+  }
+  .reserva__formulario:has(:where([name=invitados][value="3"]:checked)) .aviso__total--3 {
+    display: inline;
   }
 }
 @layer components {

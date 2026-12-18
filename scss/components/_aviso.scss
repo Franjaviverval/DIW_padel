@@ -1,0 +1,33 @@
+@use "../abstracts" as *;
+
+@layer components {
+  .aviso {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-m);
+    padding: var(--espacio-s);
+    margin: var(--espacio-m) 0;
+    border: 1px solid var(--color-acento);
+    border-radius: var(--radio-tarjeta);
+    background-color: var(--color-acento-tenue);
+    font-family: var(--fuente-mono);
+  }
+}
+
+$invitados-max: 3;
+
+@layer components {
+  .reserva__formulario:has(:where([name="invitados"][value="0"]:checked)) .aviso {
+    display: none;
+  }
+
+  .reserva__formulario .aviso__total {
+    display: none;
+  }
+
+  @for $n from 1 through $invitados-max {
+    .reserva__formulario:has(:where([name="invitados"][value="#{$n}"]:checked)) .aviso__total--#{$n} {
+      display: inline;
+    }
+  }
+}
