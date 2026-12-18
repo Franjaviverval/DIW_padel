@@ -12,6 +12,14 @@
     background-color: var(--color-superficie);
     cursor: pointer;
   }
+
+  .invitados__invitado:has(:focus-visible) {
+    @include foco-visible;
+  }
+
+  .invitados__invitado :focus-visible {
+    outline: none;
+  }
 }
 
 .invitados__invitado:has(:checked) {

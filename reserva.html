@@ -50,17 +50,17 @@
     <form action="justificante.html" method="get" class="form reserva__formulario">
       <fieldset class="form__fieldset">
         <legend>Invitados no residentes</legend>
-        <label class="form_label"> 0
-          <input class="form__input" type="radio" name="invitados" value="0" checked>
+        <label class="invitados__invitado">Ninguno
+          <input class="form__input" id="invitados-0" type="radio" name="invitados" value="0" checked>
         </label>
-        <label class="form_label">1
-          <input class="form__input" type="radio" name="invitados" value="1">
+        <label class="invitados__invitado">1
+          <input class="form__input" id="invitados-1" type="radio" name="invitados" value="1">
         </label>
-        <label class="form_label">2
-          <input class="form__input" type="radio" name="invitados" value="2">
+        <label class="invitados__invitado">2
+          <input class="form__input" id="invitados-2" type="radio" name="invitados" value="2">
         </label>
-        <label class="form_label">3
-          <input class="form__input" type="radio" name="invitados" value="3">
+        <label class="invitados__invitado">3
+          <input class="form__input" id="invitados-3" type="radio" name="invitados" value="3">
         </label>
       </fieldset>
 
@@ -71,11 +71,12 @@
         <p class="aviso__dato">Concepto: <code>PADEL 4ºA 19 NOV</code></p>
       </section>
 
-      <section>
+      <section class="campo">
         <label>
           <input type="checkbox" name="normas" value="aceptadas" required>
           He leído y acepto las <a href="normas.html">normas de uso</a>
         </label>
+        <p class="campo__error">▲ Acepta las normas de uso para confirmar la reserva.</p>
       </section>
 
       <nav>

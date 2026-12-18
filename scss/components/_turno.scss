@@ -43,10 +43,18 @@
       color: var(--color-error);
     }
 
+    &:has(:focus-visible) {
+      @include foco-visible;
+    }
+
     // TODO: estados seleccionado, ocupado y foco
   }
 
   .turno .turno__control {
     appearance: none;
+  }
+
+  .turno__control:focus-visible {
+    outline: none;
   }
 }

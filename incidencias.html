@@ -28,20 +28,21 @@
     <h1>Incidencia</h1>
 
     <form action="incidencias.html" method="post" class="form--incidencia">
-      <fieldset class="form__fieldset form__fieldset--fila">
+      <fieldset class="form__fieldset form__fieldset--fila campo">
         <legend class="form__legend">Tipo incidencia</legend>
         <label for="radio-estado" class="form__label"> Estado
-          <input type="radio" name="tipo" value="estado" class="form__radio" id="radio-estado">
+          <input type="radio" name="tipo" value="estado" class="form__radio" id="radio-estado" required>
         </label>
         <label for="radio-iluminacion" class="form__label"> Iluminación
-          <input type="radio" name="tipo" value="iluminacion" class="form__radio" id="radio-iluminacion">
+          <input type="radio" name="tipo" value="iluminacion" class="form__radio" id="radio-iluminacion" required>
         </label>
         <label for="radio-acceso" class="form__label"> Acceso
-          <input type="radio" name="tipo" value="acceso" class="form__radio" id="radio-acceso">
+          <input type="radio" name="tipo" value="acceso" class="form__radio" id="radio-acceso" required>
         </label>
         <label for="radio-tipo" class="form__label"> Convivencia
-          <input type="radio" name="tipo" value="convivencia" class="form__radio" id="radio-tipo">
+          <input type="radio" name="tipo" value="convivencia" class="form__radio" id="radio-tipo" required>
         </label>
+        <p class="campo__error">▲ Elige el tipo de incidencia.</p>
       </fieldset>
 
       <fieldset class="form__fieldset">
@@ -51,15 +52,24 @@
         <label for="input-fecha" class="form__label">Fecha</label>
         <input type="date" name="fecha" id="input-fecha" class="form__input">
 
-        <label for="input-desc" class="form__label">Descripción</label>
-        <textarea name="descripcion" id="input-desc" class="form__input"></textarea>
+        <div class="campo">
+          <label for="input-desc" class="form__label">Descripción</label>
+          <textarea name="descripcion" id="input-desc" class="form__input" required></textarea>
+          <p class="campo__error">▲ Describe brevemente qué ha ocurrido.</p>
+        </div>
 
-        <label for="input-correo" class="form__label">Email</label>
-        <input type="email" name="email" id="input-correo" class="form__input">
+        <div class="campo">
+          <label for="input-correo" class="form__label">Email</label>
+          <input type="email" name="email" id="input-correo" class="form__input">
+          <p class="campo__error">▲ Escribe un correo con arroba, por ejemplo nombre@correo.example, o déjalo vacío.</p>
+        </div>
 
-        <label for="input-privacidad" class="form__label">Privacidad
-          <input type="checkbox" name="privado" id="input-privacidad" class="form__check" required>
-        </label>
+        <div class="campo">
+          <label for="input-privacidad" class="form__label">Privacidad
+            <input type="checkbox" name="privado" id="input-privacidad" class="form__check" required>
+          </label>
+          <p class="campo__error">▲ Acepta la política de privacidad para enviar la incidencia.</p>
+        </div>
 
         <button type="submit" class="form__button" id="btn-enviar">Enviar</button>
         <button type="reset" class="boton--peligro">Borrar formulario</button>

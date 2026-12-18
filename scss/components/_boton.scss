@@ -41,7 +41,10 @@
     }
 
     &:disabled {
-      opacity: 0.5;
+      border-style: dashed;
+      border-color: var(--color-borde-control);
+      background-color: var(--color-superficie);
+      color: var(--color-texto-suave);
       cursor: not-allowed;
     }
 
@@ -50,8 +53,6 @@
     }
   }
 
-  // Variante secundaria fuera del bloque .boton para que su :hover
-  // quede en (0,2,0): .boton--secundario:hover
   .boton--secundario {
     border-color: currentcolor;
     background-color: transparent;
