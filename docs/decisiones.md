@@ -85,3 +85,16 @@ práctica.
 3. Cuando no caben los elementos se desplazan hacia abajo
 
 4. La barra inferior es más accesible y rápida de manejar. El menú desplegable lo usaría en caso de que hubiera más opciones que mostrar y no cupieran en la barra inferior.
+
+## Respuestas a la fase 4
+
+Al cambiar de página la página ignora el tema que hubiera escogido el usuario en la página anterior y vuelve situarse en "sistema". Esto va en contra de la heurística de Nielsen "Consistencia y estandares" ya que el usuario espera que al clicar un elemento y pasar de página se mantenta el tema que había escogido anteriormente.
+
+Tema redefine tokens para que cada componente que los use no tenga que preocuparse por el valor concreto. Le basta con usar el nombre de las variables a las que se les asignó el color. En el fichero donde se definieron dichas variables ya se les asignó un valor para modo oscuro y para modo claro. De este modo únicamente hace falta que una regla escoja entre uno y otro según el tema escogido. A la hora de escoger color, los componentes no tienen que preocuparse por ello. Si más adelante deseáramos modificar dichos colores, bastaría con modificarlo en un único lugar, para que el resto de la aplicación lo usara.
+
+En impresión se eliminaron todos los elementos innecesarios de interfaz, como la selección de tema, botones, enlaces...
+
+.reserva__formulario:has([name="invitados"][value="0"]:checked).aviso         =>  especificidad de (0,5,0)     Rechazada por Styleint porque supera el límite establecido de (0,2,0)
+.reserva__formulario:has(:where([name="invitados"][value="0"]:checked)).aviso => especificidad (0,2,0)
+
+De cara a la impresión, aunque se seleccione el tema oscuro, aparecerá claro porque impresion se declara después de tokens, por lo que se sobreescribe el tema. La especificidad se mira cuando ambas están en la misma capa. En nuestro caso, daría igual porque impresión tienen más especificidad, por lo que seguiría sobreescribiendo el tema aunque formaran parte de la misma capa.

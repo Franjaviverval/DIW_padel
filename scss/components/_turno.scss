@@ -41,6 +41,7 @@
 
     &:has(:disabled) {
       color: var(--color-error);
+      cursor: not-allowed;
     }
 
     &:has(:focus-visible) {

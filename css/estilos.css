@@ -475,6 +475,7 @@
   }
   .turno:has(:disabled) {
     color: var(--color-error);
+    cursor: not-allowed;
   }
   .turno:has(:focus-visible) {
     outline: 3px solid var(--color-foco);
