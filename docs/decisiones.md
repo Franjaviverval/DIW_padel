@@ -94,7 +94,7 @@ Tema redefine tokens para que cada componente que los use no tenga que preocupar
 
 En impresión se eliminaron todos los elementos innecesarios de interfaz, como la selección de tema, botones, enlaces...
 
-.reserva__formulario:has([name="invitados"][value="0"]:checked).aviso         =>  especificidad de (0,5,0)     Rechazada por Styleint porque supera el límite establecido de (0,2,0)
+.reserva__formulario:has([name="invitados"][value="0"]:checked).aviso         =>  especificidad de (0,5,0)     Rechazada por Stylelint porque supera el límite establecido de (0,2,0)
 .reserva__formulario:has(:where([name="invitados"][value="0"]:checked)).aviso => especificidad (0,2,0)
 
 De cara a la impresión, aunque se seleccione el tema oscuro, aparecerá claro porque impresion se declara después de tokens, por lo que se sobreescribe el tema. La especificidad se mira cuando ambas están en la misma capa. En nuestro caso, daría igual porque impresión tienen más especificidad, por lo que seguiría sobreescribiendo el tema aunque formaran parte de la misma capa.

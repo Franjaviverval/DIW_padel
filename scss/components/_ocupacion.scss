@@ -13,10 +13,11 @@
     content: "";
     block-size: var(--espacio-2xs);
     border: 1px solid var(--color-borde-control);
-    background: linear-gradient(
-      to right,
-      var(--color-acento) var(--ocupacion, 0%),
-      var(--color-superficie) var(--ocupacion, 0%)
-    );
+    background:
+      linear-gradient(
+        to right,
+        var(--color-acento) var(--ocupacion, 0%),
+        var(--color-superficie) var(--ocupacion, 0%)
+      );
   }
 }
